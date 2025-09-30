@@ -1,5 +1,4 @@
-## Hi there 👋
-
+<h2 align="center"> This is Heading Tag! </h2>
 <!--
 **rathkhush/rathkhush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
